@@ -1,0 +1,37 @@
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app>
+  <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+  	<servlet-name>League</servlet-name>
+  	<display-name>League</display-name>
+  	<description></description>
+  	<servlet-class>sl314.myclasses.League</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>LeaguesListener</servlet-name>
+  	<display-name>LeaguesListener</display-name>
+  	<description></description>
+  	<servlet-class>sl314.myprograms.LeaguesListener</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>RefreshListener</servlet-name>
+  	<display-name>RefreshListener</display-name>
+  	<description></description>
+  	<servlet-class>sl314.RefreshListener</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>League</servlet-name>
+  	<url-pattern>/League</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>LeaguesListener</servlet-name>
+  	<url-pattern>/LeaguesListener</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>RefreshListener</servlet-name>
+  	<url-pattern>/RefreshListener</url-pattern>
+  </servlet-mapping>
+</web-app>
